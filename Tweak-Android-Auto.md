@@ -1,6 +1,6 @@
 # 🤖 Android Auto Mod
 
-*Part of [All Tweaks](Tweaks) (System)* · Version **2.1.0** (bundles OEM AA Wireless Mod **2.1.0**) · Firmware **74.00.324 / 74.00.331 / 74.00.333**
+*Part of [All Tweaks](Tweaks) (System)* · Version **2.1.1** (bundles OEM AA Wireless Mod **2.1.0**) · Firmware **74.00.324 / 74.00.331 / 74.00.333**
 
 Unlocks touchscreen input while driving in Android Auto, forwards turn-by-turn navigation, lane guidance, and street names to the Active Driving Display (HUD), keeps factory SD-card speed limits visible, enables Android Auto Wireless, and fixes cut-off navigation voice prompts.
 
@@ -179,4 +179,4 @@ If MZD Tweaks blocks installation because another Android Auto Mod shim (`libpat
   - `libpatch-svcjcinavi.so`: `8d836ebdffd95fb9ff21cfe9af6d8e06c0cb3aa53a4c5818bce17c0fd23acb00`
   - `aaw_listend`: `15eef1c1a578f6b5e0d895c39fe3eddb6f2e87efd9f5327bf2230ccabdb609de`
   - `aaw_handler`: `d87343b735c377a0ef727dd6cc13d16f7f66a71dc47cc7bb7219ed403dc881fc`
-  - `start-aa-ap.sh` and the `BdsConfiguration.xml` record are upstream's `resources/wl/start-aa-ap.sh` and `resources/BdsConfiguration.xml.patch` at the same commit.
+  - `start-aa-ap.sh` and the `BdsConfiguration.xml` record are upstream's `resources/wl/start-aa-ap.sh` and `resources/BdsConfiguration.xml.patch` at the same commit; `start-aa-ap.sh` additionally keeps `/data_persist/log/aaw-boot.log` bounded (over 64 KB, only the last 32 KB are kept).
